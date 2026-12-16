@@ -290,5 +290,26 @@
     "description": "",
     "category": "Відео",
     "orientation": "vertical"
+  },
+  {
+    "type": "video",
+    "youtubeId": "h_DZ5oDeQeo",
+    "description": "",
+    "category": "Відео",
+    "orientation": "vertical"
+  },
+  {
+    "type": "video",
+    "youtubeId": "_pdMUCslYto",
+    "description": "",
+    "category": "Відео",
+    "orientation": "vertical"
+  },
+  {
+    "type": "video",
+    "youtubeId": "IAi9ZA0_Rqk",
+    "description": "",
+    "category": "Відео",
+    "orientation": "vertical"
   }
 ]
